@@ -59,6 +59,7 @@ typedef struct s_ps
 	t_op	*ops;
 	t_op	*last;
 	t_strat	strat;
+	t_strat	used;
 	int		bench;
 	double	disorder;
 }	t_ps;
@@ -78,7 +79,7 @@ void	rot(t_stack *s);
 void	revrot(t_stack *s);
 void	apply_op(t_ps *ps, t_op_type op);
 void	do_op(t_ps *ps, t_op_type op);
-void	medium(t_ps *ps);
+void	medium_strat(t_ps *ps);
 double	compute_disorder(t_stack *s);
 void	print_bench(t_ps *ps);
 int		is_sorted(t_stack *s);
@@ -88,5 +89,6 @@ int		find_imax(t_stack *s);
 int		sq_rt(int n);
 void	index_stack(t_ps *ps);
 void	simple_strat(t_ps *ps);
+void	complex_strat(t_ps *ps)
 
 #endif

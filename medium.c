@@ -58,7 +58,7 @@ static void	buck_sort(t_ps *ps)
 	}
 }
 
-void	medium(t_ps *ps)
+void	medium_strat(t_ps *ps)
 {
 	int	buck;
 

@@ -20,7 +20,7 @@ int	main(int argc, char **argv)
 	ps.strat = ADAPTIVE;
 	if (!parse(&ps, argc, argv))
 		return (0);
-	compute_disorder(ps.disorder);
+	ps.disorder = compute_disorder(&ps.a);
 	/*if (is_sorted(&ps.a) == 0)
 		order();*/
 	print_ops(&ps);

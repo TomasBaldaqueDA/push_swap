@@ -15,9 +15,11 @@ SRCS =  main.c \
 	ops_two.c \
 	simple.c \
 	medium.c \
+	complex.c\
 	index.c \
 	bench.c \
 	disorder.c \
+	order.c \
 	utils.c
 
 OBJS = $(SRCS:.c=.o)
