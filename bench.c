@@ -80,10 +80,11 @@ void	print_bench(t_ps *ps)
 
 	ft_bzero(counts, sizeof(counts));
 	total = count_ops(ps, counts);
-	ft_putstr_fd("[bench] disorder:  ", 2);
+	ft_putstr_fd("[bench] disorder: ", 2);
 	print_percent(ps->disorder);
 	ft_putchar_fd('\n', 2);
-	ft_putstr_fd("[bench] total_ops:  ", 2);
+	//strat_print(ps);
+	ft_putstr_fd("[bench] total_ops: ", 2);
 	ft_putnbr_fd(total, 2);
 	ft_putchar_fd('\n', 2);
 	print_line_sp(counts);
