@@ -6,7 +6,7 @@
 /*   By: jose-fgu <jose-fgu@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:13:02 by toafonso          #+#    #+#             */
-/*   Updated: 2026/11/26 15:12:08 by jose-fgu         ###   ########.fr       */
+/*   Updated: 2026/12/02 17:08:32 by jose-fgu         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,16 +52,42 @@ void	print_ops(t_ps *ps)
 
 int	find_imin(t_stack *s)
 {
-	int i;
+	int	i;
 	int	min;
 
 	i = 1;
 	min = 0;
-	while(i < s->len)
+	while (i < s->len)
 	{
 		if (s->arr[min] > s->arr[i])
 			min = i;
 		i++;
 	}
 	return (min);
+}
+
+int	find_imax(t_stack *s)
+{
+	int	i;
+	int	max;
+
+	i = 1;
+	max = 0;
+	while (i < s->len)
+	{
+		if (s->arr[max] < s->arr[i])
+			max = i;
+		i++;
+	}
+	return (max);
+}
+
+int	sq_rt(int n)
+{
+	int	i;
+
+	i = 1;
+	while (i * i <= n)
+		i++;
+	return (i - 1);
 }

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: toafonso <toafonso@student.42.fr>          +#+  +:+       +#+        */
+/*   By: jose-fgu <jose-fgu@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 16:30:28 by jose-fgu          #+#    #+#             */
-/*   Updated: 2026/12/02 15:09:08 by toafonso         ###   ########.fr       */
+/*   Updated: 2026/12/02 17:22:18 by jose-fgu         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,12 +30,39 @@ static void	bucket_move(t_ps *ps, int buck)
 	}
 }
 
+static void	buck_sort(t_ps *ps)
+{
+	int	pos_max;
+
+	while (ps->b.len != 0)
+	{
+		pos_max = find_imax(&ps->b);
+		if (pos_max <= ps->b.len / 2)
+		{
+			while (pos_max > 0)
+			{
+				do_op(ps, RB);
+				pos_max--;
+			}
+		}
+		else
+		{
+			pos_max = ps->b.len - pos_max;
+			while (pos_max > 0)
+			{
+				do_op(ps, RRB);
+				pos_max--;
+			}
+		}
+		do_op(ps, PA);
+	}
+}
+
 void	medium(t_ps *ps)
 {
 	int	buck;
 
 	buck = sq_rt(ps->a.len);
 	bucket_move(ps, buck);
-	createbucket
-	index_stack();
+	buck_sort(ps);
 }
