@@ -12,7 +12,12 @@ SRCS =  main.c \
 	parse.c \
 	init.c \
 	ops_one.c \
-	ops_two.c
+	ops_two.c \
+	simple.c \
+	medium.c \
+	index.c \
+	bench.c \
+	disorder.c
 
 OBJS = $(SRCS:.c=.o)
 

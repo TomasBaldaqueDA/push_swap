@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jose-fgu <jose-fgu@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: toafonso <toafonso@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 16:55:25 by toafonso          #+#    #+#             */
-/*   Updated: 2026/11/26 14:59:42 by jose-fgu         ###   ########.fr       */
+/*   Updated: 2026/12/02 16:11:49 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,8 +20,9 @@ int	main(int argc, char **argv)
 	ps.strat = ADAPTIVE;
 	if (!parse(&ps, argc, argv))
 		return (0);
-	if (is_sorted(&ps.a) == 0)
-		//order();
+	compute_disorder(ps.disorder);
+	/*if (is_sorted(&ps.a) == 0)
+		order();*/
 	print_ops(&ps);
 	free_all(&ps);
 	return (0);

@@ -6,7 +6,7 @@
 /*   By: toafonso <toafonso@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 14:47:01 by toafonso          #+#    #+#             */
-/*   Updated: 2026/11/26 15:32:37 by toafonso         ###   ########.fr       */
+/*   Updated: 2026/12/02 16:18:11 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -78,5 +78,8 @@ void	rot(t_stack *s);
 void	revrot(t_stack *s);
 void	apply_op(t_ps *ps, t_op_type op);
 void	do_op(t_ps *ps, t_op_type op);
+void	medium(t_ps *ps);
+double	compute_disorder(t_stack *s);
+void	print_bench(t_ps *ps);
 
 #endif
