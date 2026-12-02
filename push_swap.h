@@ -6,7 +6,7 @@
 /*   By: toafonso <toafonso@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 14:47:01 by toafonso          #+#    #+#             */
-/*   Updated: 2026/12/02 16:18:11 by toafonso         ###   ########.fr       */
+/*   Updated: 2026/12/02 16:21:04 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -81,5 +81,12 @@ void	do_op(t_ps *ps, t_op_type op);
 void	medium(t_ps *ps);
 double	compute_disorder(t_stack *s);
 void	print_bench(t_ps *ps);
+int		is_sorted(t_stack *s);
+void	print_ops(t_ps *ps);
+int		find_imin(t_stack *s);
+int		find_imax(t_stack *s);
+int		sq_rt(int n);
+void	index_stack(t_ps *ps);
+void	simple_strat(t_ps *ps);
 
 #endif

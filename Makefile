@@ -17,7 +17,8 @@ SRCS =  main.c \
 	medium.c \
 	index.c \
 	bench.c \
-	disorder.c
+	disorder.c \
+	utils.c
 
 OBJS = $(SRCS:.c=.o)
 
