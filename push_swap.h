@@ -81,6 +81,7 @@ void	apply_op(t_ps *ps, t_op_type op);
 void	do_op(t_ps *ps, t_op_type op);
 void	medium_strat(t_ps *ps);
 double	compute_disorder(t_stack *s);
+void	order(t_ps *ps);
 void	print_bench(t_ps *ps);
 int		is_sorted(t_stack *s);
 void	print_ops(t_ps *ps);
@@ -89,6 +90,6 @@ int		find_imax(t_stack *s);
 int		sq_rt(int n);
 void	index_stack(t_ps *ps);
 void	simple_strat(t_ps *ps);
-void	complex_strat(t_ps *ps)
+void	complex_strat(t_ps *ps);
 
 #endif
