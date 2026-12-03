@@ -6,7 +6,7 @@
 /*   By: toafonso <toafonso@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 16:44:21 by jose-fgu          #+#    #+#             */
-/*   Updated: 2026/11/24 17:39:31 by toafonso         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:00:26 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,22 +24,6 @@ void	ab_stack(t_ps *ps, int cap)
 	ps->b.cap = cap;
 	ps->a.len = 0;
 	ps->b.len = 0;
-}
-
-void	stack_filler(t_ps *ps, int argc, char **argv, int start)
-{
-	int	i;
-	int	n;
-
-	i = start;
-	while (i < argc)
-	{
-		if (atoi_safe(argv[i], &n) == 0)
-			error_exit(ps);
-		ps->a.arr[i - start] = n;
-		i++;
-	}
-	ps->a.len = argc - start;
 }
 
 int	dupe_check(t_stack *s)

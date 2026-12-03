@@ -22,7 +22,8 @@ SRCS =  main.c \
 	order.c \
 	utils.c \
 	bench_util.c \
-	small.c
+	small.c \
+	split.c
 
 OBJS = $(SRCS:.c=.o)
 

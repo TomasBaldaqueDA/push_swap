@@ -6,7 +6,7 @@
 /*   By: toafonso <toafonso@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 15:09:13 by toafonso          #+#    #+#             */
-/*   Updated: 2026/11/24 17:40:32 by toafonso         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:08:48 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,11 +74,15 @@ int	read_flags(t_ps *ps, int argc, char **argv)
 int	parse(t_ps *ps, int argc, char **argv)
 {
 	int	start;
+	int	count;
 
 	start = read_flags(ps, argc, argv);
 	if (start == argc)
 		return (0);
-	ab_stack(ps, argc - start);
+	count = count_numbers(argc, argv, start);
+	if (count == -1)
+		error_exit(ps);
+	ab_stack(ps, count);
 	stack_filler(ps, argc, argv, start);
 	if (dupe_check(&ps->a))
 		error_exit(ps);
