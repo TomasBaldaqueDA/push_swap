@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   bench_util.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jose-fgu <jose-fgu@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: toafonso <toafonso@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 23:32:21 by jose-fgu          #+#    #+#             */
-/*   Updated: 2026/12/02 23:53:24 by jose-fgu         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:07:20 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ void	strat_print(t_ps *ps)
 	strat[SIMPLE] = "Simple";
 	comp[SIMPLE] = "O(n^2)";
 	strat[MEDIUM] = "Medium";
-	comp[MEDIUM] = "O(n√n)"; //copiei o V do subject, pode dar erro de norma
+	comp[MEDIUM] = "O(n√n)";
 	strat[COMPLEX] = "Complex";
 	comp[COMPLEX] = "O(n log n)";
 	strat[ADAPTIVE] = "Adaptive";

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   order.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jose-fgu <jose-fgu@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: toafonso <toafonso@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 22:56:45 by jose-fgu          #+#    #+#             */
-/*   Updated: 2026/12/02 23:19:26 by jose-fgu         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:44:57 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,11 @@ void	order(t_ps *ps)
 	st_picker(ps);
 	if (is_sorted(&ps->a))
 		return ;
+	if (ps->strat == ADAPTIVE && ps->a.len <= 5)
+	{
+		sort_small(ps);
+		return ;
+	}
 	if (ps->used == SIMPLE)
 		simple_strat(ps);
 	else if (ps->used == MEDIUM)

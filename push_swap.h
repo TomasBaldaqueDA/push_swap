@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: toafonso <toafonso@student.42.fr>          +#+  +:+       +#+        */
+/*   By: toafonso <toafonso@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 14:47:01 by toafonso          #+#    #+#             */
-/*   Updated: 2026/12/02 16:21:04 by toafonso         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:46:06 by toafonso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,5 +92,6 @@ void	index_stack(t_ps *ps);
 void	simple_strat(t_ps *ps);
 void	complex_strat(t_ps *ps);
 void	strat_print(t_ps *ps);
+void	sort_small(t_ps *ps);
 
 #endif

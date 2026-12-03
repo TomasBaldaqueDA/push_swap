@@ -21,7 +21,8 @@ SRCS =  main.c \
 	disorder.c \
 	order.c \
 	utils.c \
-	bench_utils.c
+	bench_util.c \
+	small.c
 
 OBJS = $(SRCS:.c=.o)
 
