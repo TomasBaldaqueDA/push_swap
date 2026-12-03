@@ -91,5 +91,6 @@ int		sq_rt(int n);
 void	index_stack(t_ps *ps);
 void	simple_strat(t_ps *ps);
 void	complex_strat(t_ps *ps);
+void	strat_print(t_ps *ps);
 
 #endif

@@ -21,9 +21,11 @@ int	main(int argc, char **argv)
 	if (!parse(&ps, argc, argv))
 		return (0);
 	ps.disorder = compute_disorder(&ps.a);
-	/*if (is_sorted(&ps.a) == 0)
-		order();*/
+	index_stack(&ps);
+	order(&ps);
 	print_ops(&ps);
+	if (ps.bench != 0)
+		print_bench(&ps);
 	free_all(&ps);
 	return (0);
 }
